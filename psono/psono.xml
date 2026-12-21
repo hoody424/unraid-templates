@@ -15,7 +15,7 @@ Before the first start: a PostgreSQL database and settings.yaml in the config fo
   <Category>Security:</Category>
   <WebUI>http://[IP]:[PORT:80]/info/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/hoody424/unraid-templates/main/psono/psono.xml</TemplateURL>
-  <Icon>https://doc.psono.com/images/hero.png</Icon>
+  <Icon>https://raw.githubusercontent.com/hoody424/unraid-templates/main/images/psono-icon.png</Icon>
   <ExtraSearchTerms>password manager vault team bitwarden vaultwarden</ExtraSearchTerms>
   <Requires>A PostgreSQL database and settings.yaml in the config folder before the first start (see the README).</Requires>
   <Changes>
